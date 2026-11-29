@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "君の縄",
+  "appearance": "dark",
+  "canvas": "#0a1628",
+  "accent": "#5fb4ff",
+  "colors": {
+    "sidebar": "#08111fcc",
+    "surface": "#0d1b30",
+    "messageSurface": "#132845e6"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(5,10,20,.45), rgba(5,10,20,.45)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(10,22,40,.75) !important; backdrop-filter: blur(12px); }\n.chat-markdown { text-shadow: 0 1px 2px rgba(0,0,0,.6); }"
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "千と千尋の神隠し",
+  "appearance": "light",
+  "canvas": "#f4fbff",
+  "accent": "#1592d4",
+  "colors": {
+    "sidebar": "#eef8fde6",
+    "messageSurface": "#ffffffe0"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(255,255,255,.8) !important; backdrop-filter: blur(12px); }\n.chat-markdown { text-shadow: 0 0 4px rgba(255,255,255,.9); }"
+}
