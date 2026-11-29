@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "天空の城ラピュタ",
+  "appearance": "light",
+  "canvas": "#eef6fb",
+  "accent": "#2a7fc0",
+  "colors": {
+    "sidebar": "#ffffff00",
+    "sidebarRowHover": "#ffffff59",
+    "sidebarRowActive": "#ffffff80",
+    "sidebarRowSelected": "#ffffff99",
+    "sidebarBorder": "#ffffff66",
+    "toolbar": "#ffffff00",
+    "toolbarBorder": "#ffffff66",
+    "messageSurface": "#ffffffe0"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,.35)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n[data-slot=\"sidebar-inner\"], :has(> [data-right-panel-tabbar]) { background: linear-gradient(rgba(240,248,255,.72), rgba(240,248,255,.72)), var(--theme-background-image) center / cover no-repeat fixed !important; border-color: rgba(255,255,255,.5) !important; }\n[data-right-panel-tabbar], [data-right-panel-surface-content], [data-right-panel-surface-content] > div, [data-right-panel-surface-content] > div > div { background: transparent !important; }\n[data-chat-header] { background: linear-gradient(rgba(240,248,255,.6), rgba(240,248,255,.6)), var(--theme-background-image) center / cover no-repeat fixed !important; border-bottom: 1px solid rgba(255,255,255,.5) !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(255,255,255,.8) !important; backdrop-filter: blur(12px); }\n[data-slot=\"popover-popup\"], [data-slot=\"menu-popup\"] { background: rgba(255,255,255,.75) !important; backdrop-filter: blur(16px); }\n.chat-markdown { text-shadow: 0 0 4px rgba(255,255,255,.9); }"
+}
