@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "風立ちぬ",
+  "appearance": "light",
+  "canvas": "#f1f8f2",
+  "accent": "#3a9a5a",
+  "colors": {
+    "sidebar": "#ffffff00",
+    "sidebarRowHover": "#ffffff59",
+    "sidebarRowActive": "#ffffff80",
+    "sidebarRowSelected": "#ffffff99",
+    "sidebarBorder": "#ffffff66",
+    "toolbar": "#ffffff00",
+    "toolbarBorder": "#ffffff66",
+    "messageSurface": "#ffffffe0"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(255,255,255,.38), rgba(255,255,255,.38)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n[data-slot=\"sidebar-inner\"], :has(> [data-right-panel-tabbar]) { background: linear-gradient(rgba(242,250,244,.76), rgba(242,250,244,.76)), var(--theme-background-image) center / cover no-repeat fixed !important; border-color: rgba(255,255,255,.5) !important; }\n[data-right-panel-tabbar], [data-right-panel-surface-content], [data-right-panel-surface-content] > div, [data-right-panel-surface-content] > div > div { background: transparent !important; }\n[data-chat-header] { background: linear-gradient(rgba(242,250,244,.62), rgba(242,250,244,.62)), var(--theme-background-image) center / cover no-repeat fixed !important; border-bottom: 1px solid rgba(255,255,255,.5) !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(255,255,255,.82) !important; backdrop-filter: blur(12px); }\n[data-slot=\"popover-popup\"], [data-slot=\"menu-popup\"] { background: rgba(255,255,255,.75) !important; backdrop-filter: blur(16px); }\n.chat-markdown { text-shadow: 0 0 4px rgba(255,255,255,.9); }"
+}
