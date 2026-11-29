@@ -5,9 +5,15 @@
   "canvas": "#0a1628",
   "accent": "#5fb4ff",
   "colors": {
-    "sidebar": "#08111fcc",
+    "sidebar": "#00000000",
+    "sidebarRowHover": "#ffffff14",
+    "sidebarRowActive": "#ffffff1f",
+    "sidebarRowSelected": "#5fb4ff33",
+    "sidebarBorder": "#ffffff1a",
+    "toolbar": "#00000000",
+    "toolbarBorder": "#ffffff1a",
     "surface": "#0d1b30",
     "messageSurface": "#132845e6"
   },
-  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(5,10,20,.45), rgba(5,10,20,.45)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(10,22,40,.75) !important; backdrop-filter: blur(12px); }\n.chat-markdown { text-shadow: 0 1px 2px rgba(0,0,0,.6); }"
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(5,10,20,.45), rgba(5,10,20,.45)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n[data-slot=\"sidebar-inner\"], :has(> [data-right-panel-tabbar]) { background: linear-gradient(rgba(6,12,24,.7), rgba(6,12,24,.7)), var(--theme-background-image) center / cover no-repeat fixed !important; border-color: rgba(255,255,255,.1) !important; }\n[data-right-panel-tabbar], [data-right-panel-surface-content], [data-right-panel-surface-content] > div, [data-right-panel-surface-content] > div > div { background: transparent !important; }\n[data-chat-header] { background: linear-gradient(rgba(6,12,24,.6), rgba(6,12,24,.6)), var(--theme-background-image) center / cover no-repeat fixed !important; border-bottom: 1px solid rgba(255,255,255,.1) !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(10,22,40,.75) !important; backdrop-filter: blur(12px); }\n[data-slot=\"popover-popup\"], [data-slot=\"menu-popup\"] { background: rgba(10,22,40,.75) !important; backdrop-filter: blur(16px); }\n.chat-markdown { text-shadow: 0 1px 2px rgba(0,0,0,.6); }"
 }
