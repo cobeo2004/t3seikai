@@ -6,7 +6,7 @@
 On another machine:
 
 ```sh
-git clone https://github.com/cobeo2004/t3-themes ~/.t3/userdata/themes
+git clone https://github.com/cobeo2004/t3seikai ~/.t3/userdata/themes
 ```
 
 Then pick the theme in T3 Code settings. Update later with `git -C ~/.t3/userdata/themes pull`.
