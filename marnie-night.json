@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "思い出のマーニー",
+  "appearance": "dark",
+  "canvas": "#0c1a24",
+  "accent": "#e8b860",
+  "colors": {
+    "sidebar": "#00000000",
+    "sidebarRowHover": "#ffffff14",
+    "sidebarRowActive": "#ffffff1f",
+    "sidebarRowSelected": "#e8b86033",
+    "sidebarBorder": "#ffffff1a",
+    "toolbar": "#00000000",
+    "toolbarBorder": "#ffffff1a",
+    "surface": "#10212d",
+    "messageSurface": "#152a38e6"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(5,12,18,.42), rgba(5,12,18,.42)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n[data-slot=\"sidebar-inner\"], :has(> [data-right-panel-tabbar]) { background: linear-gradient(rgba(5,12,18,.7), rgba(5,12,18,.7)), var(--theme-background-image) center / cover no-repeat fixed !important; border-color: rgba(255,255,255,.1) !important; }\n[data-right-panel-tabbar], [data-right-panel-surface-content], [data-right-panel-surface-content] > div, [data-right-panel-surface-content] > div > div { background: transparent !important; }\n[data-chat-header] { background: linear-gradient(rgba(5,12,18,.6), rgba(5,12,18,.6)), var(--theme-background-image) center / cover no-repeat fixed !important; border-bottom: 1px solid rgba(255,255,255,.1) !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(10,22,32,.78) !important; backdrop-filter: blur(12px); }\n[data-slot=\"popover-popup\"], [data-slot=\"menu-popup\"] { background: rgba(10,22,32,.78) !important; backdrop-filter: blur(16px); }\n.chat-markdown { text-shadow: 0 1px 2px rgba(0,0,0,.7); }"
+}

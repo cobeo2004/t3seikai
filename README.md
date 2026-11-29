@@ -3,6 +3,8 @@
 - `comet-night` — 君の縄 (dark)
 - `spirited-hill` — 千と千尋の神隠し (light)
 - `laputa-sky` — 天空の城ラピュタ (light)
+- `marnie-night` — 思い出のマーニー (dark)
+- `mononoke-kodama` — もののけ姫 (dark)
 
 On another machine:
 

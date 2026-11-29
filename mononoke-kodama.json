@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "もののけ姫",
+  "appearance": "dark",
+  "canvas": "#0a1f1e",
+  "accent": "#5fe0d0",
+  "colors": {
+    "sidebar": "#00000000",
+    "sidebarRowHover": "#ffffff14",
+    "sidebarRowActive": "#ffffff1f",
+    "sidebarRowSelected": "#5fe0d033",
+    "sidebarBorder": "#ffffff1a",
+    "toolbar": "#00000000",
+    "toolbarBorder": "#ffffff1a",
+    "surface": "#0d2422",
+    "messageSurface": "#123230e6"
+  },
+  "css": "[data-workspace-area=\"conversation\"] { background: linear-gradient(rgba(4,14,13,.5), rgba(4,14,13,.5)), var(--theme-background-image) center / cover no-repeat fixed !important; }\n[data-slot=\"sidebar-inner\"], :has(> [data-right-panel-tabbar]) { background: linear-gradient(rgba(4,14,13,.72), rgba(4,14,13,.72)), var(--theme-background-image) center / cover no-repeat fixed !important; border-color: rgba(255,255,255,.1) !important; }\n[data-right-panel-tabbar], [data-right-panel-surface-content], [data-right-panel-surface-content] > div, [data-right-panel-surface-content] > div > div { background: transparent !important; }\n[data-chat-header] { background: linear-gradient(rgba(4,14,13,.62), rgba(4,14,13,.62)), var(--theme-background-image) center / cover no-repeat fixed !important; border-bottom: 1px solid rgba(255,255,255,.1) !important; }\n.messages-timeline-scroll { background: transparent !important; }\n[data-slot=\"composer-host\"] { background: rgba(8,26,25,.78) !important; backdrop-filter: blur(12px); }\n[data-slot=\"popover-popup\"], [data-slot=\"menu-popup\"] { background: rgba(8,26,25,.78) !important; backdrop-filter: blur(16px); }\n.chat-markdown { text-shadow: 0 1px 2px rgba(0,0,0,.7); }"
+}
